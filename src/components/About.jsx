@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FiArrowRight, FiCheckCircle, FiStar, FiActivity, FiLayers, FiTarget } from './icons/Icons';
-import doctorImg from '../assets/Doc1.png';
+import doctorImg from '../assets/Dr Krushnadas.png';
 
 const About = () => {
     return (

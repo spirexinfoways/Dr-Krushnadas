@@ -90,13 +90,8 @@ const Education = () => {
                                             <FaUniversity className="absolute -right-4 -bottom-4 text-[120px] text-slate-50 rotate-[-15deg] pointer-events-none group-hover:text-primary/5 transition-colors duration-500" />
 
                                             <div className="relative z-10">
-                                                <div className="flex flex-wrap items-center gap-3 mb-4">
-                                                    <span className="px-3 py-1 rounded-lg bg-primary/10 text-primary text-[11px] font-black uppercase tracking-wider">
-                                                        {item.year}
-                                                    </span>
-                                                </div>
                                                 <h5 className="text-xl md:text-2xl font-black text-slate-900 mb-3 leading-snug group-hover:text-primary transition-colors">
-                                                    {item.degree}
+                                                   "{item.degree}"
                                                 </h5>
                                                 <p className="text-slate-500 font-bold mb-4 flex items-center gap-2 text-sm md:text-base">
                                                     <span className="w-1.5 h-1.5 rounded-full bg-primary block shadow-[0_0_8px_rgba(26,115,232,0.5)]"></span>

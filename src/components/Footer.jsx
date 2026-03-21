@@ -97,20 +97,20 @@ const Footer = () => {
                             <li>
                                 <motion.a href="mailto:contact@drradadiya.com" className="block overflow-hidden relative h-6" initial="initial" whileHover="hover">
                                     <motion.div variants={linkHoverVariants} transition={{ duration: 0.3 }} className="flex flex-col">
-                                        <span className="h-6 leading-6">contact@drradadiya.com</span>
-                                        <span className="h-6 leading-6 text-primary">contact@drradadiya.com</span>
+                                        <span className="h-6 leading-6">Krushnadasradadiya@gmail.com</span>
+                                        <span className="h-6 leading-6 text-primary">Krushnadasradadiya@gmail.com</span>
                                     </motion.div>
                                 </motion.a>
                             </li>
                             <li>
                                 <motion.a href="tel:+919876543210" className="block overflow-hidden relative h-6" initial="initial" whileHover="hover">
                                     <motion.div variants={linkHoverVariants} transition={{ duration: 0.3 }} className="flex flex-col">
-                                        <span className="h-6 leading-6">+91 98765 43210</span>
-                                        <span className="h-6 leading-6 text-primary">+91 98765 43210</span>
+                                        <span className="h-6 leading-6">+91 79848 48323</span>
+                                        <span className="h-6 leading-6 text-primary">+91 79848 48323</span>
                                     </motion.div>
                                 </motion.a>
                             </li>
-                            <li className="pt-2 text-[15px] leading-relaxed">Health Care Hospital,<br /> Rajkot, Gujarat</li>
+                            <li className="pt-2 text-[15px] leading-relaxed">Gokul Hospital Kuvadva Road <br /> reception number :-  +91 88663 83108 emergency number :- +91 7900108108,<br /> Rajkot, Gujarat</li>
                         </ul>
                     </motion.div>
 

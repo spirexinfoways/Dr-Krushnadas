@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiMail, FiPhone, FiArrowRight, FiCheck } from './icons/Icons';
+import { FiMail, FiPhone, FiArrowRight, FiCheck, FiMapPin } from './icons/Icons';
 
 const Contact = () => {
     const [isSubmitting, setIsSubmitting] = useState(false);
@@ -94,7 +94,7 @@ const Contact = () => {
                             Are you looking for top-quality, minimally invasive medical solutions tailored to your condition? Reach out to us for a consultation.
                         </p>
 
-                        <div className="flex flex-col gap-8 lg:gap-10">
+                        <div className="flex flex-col gap-2 lg:gap-5">
                             {/* Email */}
                             <motion.div
                                 initial={{ opacity: 0, y: 20 }}
@@ -108,8 +108,8 @@ const Contact = () => {
                                 </div>
                                 <div className="flex flex-col">
                                     <span className="text-sm text-slate-400 font-semibold mb-1 tracking-wide uppercase">E-mail</span>
-                                    <a href="mailto:contact@drradadiya.com" className="text-slate-800 text-lg font-bold hover:text-primary transition-colors">
-                                        contact@drradadiya.com
+                                    <a href="Krushnadasradadiya@gmail.com" className="text-slate-800 text-lg font-bold hover:text-primary transition-colors">
+                                        Krushnadasradadiya@gmail.com
                                     </a>
                                 </div>
                             </motion.div>
@@ -127,9 +127,28 @@ const Contact = () => {
                                 </div>
                                 <div className="flex flex-col">
                                     <span className="text-sm text-slate-400 font-semibold mb-1 tracking-wide uppercase">Phone number</span>
-                                    <a href="tel:+919876543210" className="text-slate-800 text-lg font-bold hover:text-primary transition-colors">
-                                        +91 98765 43210
+                                    <a href="tel:+918866383108" className="text-slate-800 text-lg font-bold hover:text-primary transition-colors">
+                                        +91 88663 83108
                                     </a>
+                                </div>
+                            </motion.div>
+                            {/* Location */}
+                            <motion.div
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.5, delay: 0.4 }}
+                                className="flex items-center gap-6 group"
+                            >
+                                <div className="w-14 h-14 rounded-2xl bg-accent flex items-center justify-center text-primary text-2xl group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+                                    <FiMapPin />
+                                </div>
+                                <div className="flex flex-col">
+                                    <span className="text-sm text-slate-400 font-semibold mb-1 tracking-wide uppercase">Location</span>
+                                    <address className="text-slate-800 text-lg font-bold not-italic leading-tight">
+                                        Gokul Hospital, Kuvadva Road,<br />
+                                        Rajkot, Gujarat
+                                    </address>
                                 </div>
                             </motion.div>
                         </div>

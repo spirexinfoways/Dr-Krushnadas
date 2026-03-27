@@ -110,7 +110,7 @@ const Footer = () => {
                                     </motion.div>
                                 </motion.a>
                             </li>
-                            <li className="pt-2 text-[15px] leading-relaxed">Gokul Hospital Kuvadva Road <br /> reception number :-  +91 88663 83108 emergency number :- +91 7900108108,<br /> Rajkot, Gujarat</li>
+                            <li className="pt-2 text-[15px] leading-relaxed">Gokul Hospital Kuvadva Road <br /> Reception Number :-  +91 88663 83108 Emergency Number :- +91 7900108108,<br /> Rajkot, Gujarat</li>
                         </ul>
                     </motion.div>
 

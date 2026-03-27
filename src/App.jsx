@@ -13,7 +13,7 @@ const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 
 // WhatsApp number — same as in Contact.jsx (country code + number, digits only)
-const WHATSAPP_NUMBER = '919876543210';
+const WHATSAPP_NUMBER = '917984848323';
 
 function App() {
   return (

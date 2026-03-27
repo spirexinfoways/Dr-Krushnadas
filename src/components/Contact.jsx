@@ -11,7 +11,7 @@ const Contact = () => {
     const [email, setEmail] = useState('');
 
     // Doctor's WhatsApp number (replace with actual number, digits only, with country code)
-    const WHATSAPP_NUMBER = '919876543210';
+    const WHATSAPP_NUMBER = '917984848323';
 
     // Read pre-filled message from Procedures "Enquire" click
     useEffect(() => {

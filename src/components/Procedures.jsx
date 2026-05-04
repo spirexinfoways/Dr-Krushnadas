@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { proceduresData } from '../data/procedures';
 import { ProcedureIcon } from './icons/ProcedureIcons';
+import ayushmanImg from '../assets/ayushman-banner.jpeg'; 
 
 const Procedures = () => {
     const [selectedId, setSelectedId] = useState(null);
@@ -24,6 +25,7 @@ const Procedures = () => {
     }, [selectedId]);
 
     return (
+        <>
         <section id="procedures" className="py-24 bg-[#f8f9fc] overflow-hidden w-full min-h-screen">
             <div className="container mx-auto px-6 md:px-12">
 
@@ -201,6 +203,18 @@ const Procedures = () => {
                 }
             `}</style>
         </section>
+        
+        {/* Ayushman Image Section */}
+        <section className="py-12 md:py-20 ">
+            <div className="container mx-auto px-4 md:px-8 flex justify-center">
+                <img 
+                    src={ayushmanImg}
+                    alt="Procedures under Ayushman Card" 
+                    className="w-full max-w-5xl mx-auto rounded-xl shadow-lg object-contain border border-slate-200"
+                />
+            </div>
+        </section>
+        </>
     );
 };
 

@@ -21,10 +21,10 @@ const Education = () => {
         <section id="education" className="py-24 bg-[#f8f9fc] relative">
 
             {/* Background Decor - Subtle & Premium */}
-            <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
+            {/* <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
                 <div className="absolute top-0 right-0 -mr-32 -mt-32 w-[600px] h-[600px] rounded-full bg-primary/[0.04] blur-3xl"></div>
                 <div className="absolute bottom-0 left-0 -ml-32 -mb-32 w-[500px] h-[500px] rounded-full bg-slate-200/50 blur-3xl"></div>
-            </div>
+            </div> */}
 
             <div className="container mx-auto px-6 relative z-10">
 
